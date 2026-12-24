@@ -29,6 +29,11 @@ Contains Jupyter notebooks documenting data analysis using Pandas.
 ### Power BI
 Contains the Power BI dashboard file and dashboard screenshots.
 
+### Tableau
+Contains the Tableau workbook with two interactive dashboards:
+- Sales Overview – 2014
+- Profitability & Business Performance – 2014
+
 ## Project Deliverables
 - Exploratory data analysis using Pandas.
 - Executive Sales & Profitability Dashboard.
